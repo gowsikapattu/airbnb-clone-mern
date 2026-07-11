@@ -1,8 +1,8 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
-
 function RoomDetails() {
+
   const { id } = useParams();
   const [room, setRoom] = useState(null);
   const navigate = useNavigate();
