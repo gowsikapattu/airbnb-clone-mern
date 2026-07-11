@@ -8,8 +8,7 @@ function RoomDetails() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    axios
-      .get(`http://localhost:5000/rooms/${id}`)
+    axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
       .then((res) => setRoom(res.data))
       .catch((err) => console.log(err));
   }, [id]);

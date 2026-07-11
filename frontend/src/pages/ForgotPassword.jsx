@@ -10,8 +10,7 @@ function ForgotPassword() {
 
   const handleReset = async () => {
     try {
-      const res = await axios.post(
-        "http://localhost:5000/forgot-password",
+      const res = await axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
         {
           email,
           newPassword,

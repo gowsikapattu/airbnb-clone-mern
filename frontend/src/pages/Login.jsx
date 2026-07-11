@@ -11,8 +11,7 @@ function Login() {
 
   const handleLogin = async () => {
     try {
-      const res = await axios.post(
-        "http://localhost:5000/login",
+      const res = await axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
         {
           email,
           password,

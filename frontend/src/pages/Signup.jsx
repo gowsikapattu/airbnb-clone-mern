@@ -17,8 +17,7 @@ function Signup() {
     }
 
     try {
-      const res = await axios.post(
-        "http://localhost:5000/signup",
+      const res = await axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
         {
           name,
           email,

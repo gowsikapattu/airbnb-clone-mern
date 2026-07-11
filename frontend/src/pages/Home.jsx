@@ -35,9 +35,7 @@ function Home() {
 
     try {
 
-      const res = await axios.get(
-        "http://localhost:5000/rooms"
-      );
+      const res = await axios.get("https://airbnb-clone-mern-xa1s.onrender.com/rooms")
 
       setRooms(res.data);
 

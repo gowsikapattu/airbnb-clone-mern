@@ -22,7 +22,7 @@ function AddRoom() {
     e.preventDefault();
 
     try {
-      await axios.post("http://localhost:5000/add-room", room);
+      await axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
       alert("Room Added Successfully ✅");
 
       setRoom({
