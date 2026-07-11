@@ -11,12 +11,13 @@ function Login() {
 
   const handleLogin = async () => {
     try {
-      const res = await axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
-        {
-          email,
-          password,
-        }
-      );
+      const res = await axios.post(
+  "https://airbnb-clone-mern-xa1s.onrender.com/login",
+  {
+    email,
+    password,
+  }
+);
 
       alert(res.data.message);
 

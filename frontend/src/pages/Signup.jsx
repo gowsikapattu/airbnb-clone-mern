@@ -17,13 +17,14 @@ function Signup() {
     }
 
     try {
-      const res = await axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
-        {
-          name,
-          email,
-          password,
-        }
-      );
+      const res = await axios.post(
+  "https://airbnb-clone-mern-xa1s.onrender.com/signup",
+  {
+    name,
+    email,
+    password,
+  }
+);
 
       alert(res.data.message);
 
