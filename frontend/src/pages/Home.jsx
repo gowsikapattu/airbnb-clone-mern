@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
-
+const API = "https://airbnb-clone-mern-xa1s.onrender.com";
 function Home() {
 
   // States
@@ -35,8 +35,7 @@ function Home() {
 
     try {
 
-      const res = await axios.get("https://airbnb-clone-mern-xa1s.onrender.com/rooms")
-
+const res = await axios.get(`${API}/rooms`);
       setRooms(res.data);
 
     } catch (error) {
@@ -53,10 +52,9 @@ function Home() {
     try {
 
       await axios.post(
-        "http://localhost:5000/add-room",
-        formData
-      );
-
+  `${API}/add-room`,
+  formData
+);
       fetchRooms();
 
       setFormData({
@@ -79,9 +77,9 @@ function Home() {
 
     try {
 
-      await axios.delete(
-        `http://localhost:5000/delete-room/${id}`
-      );
+     await axios.delete(
+  `${API}/delete-room/${id}`
+);
 
       fetchRooms();
 
@@ -113,10 +111,9 @@ function Home() {
     try {
 
       await axios.put(
-        `http://localhost:5000/update-room/${editingId}`,
-        formData
-      );
-
+  `${API}/update-room/${editingId}`,
+  formData
+);
       fetchRooms();
 
       setEditingId(null);
