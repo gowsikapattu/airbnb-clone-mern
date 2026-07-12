@@ -51,10 +51,7 @@ const res = await axios.get(`${API}/rooms`);
 
     try {
 
-      await axios.post(
-  `${API}/add-room`,
-  formData
-);
+      await axios.post(`${API}/add-room`, formData);
       fetchRooms();
 
       setFormData({

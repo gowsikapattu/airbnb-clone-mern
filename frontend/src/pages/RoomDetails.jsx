@@ -7,11 +7,14 @@ function RoomDetails() {
   const [room, setRoom] = useState(null);
   const navigate = useNavigate();
 
-  useEffect(() => {
-    axios.post("https://airbnb-clone-mern-xa1s.onrender.com/add-room", roomData)
-      .then((res) => setRoom(res.data))
-      .catch((err) => console.log(err));
-  }, [id]);
+  const API = "https://airbnb-clone-mern-xa1s.onrender.com";
+
+useEffect(() => {
+  axios
+    .get(`${API}/rooms/${id}`)
+    .then((res) => setRoom(res.data))
+    .catch((err) => console.log(err));
+}, [id]);
 
   if (!room) {
     return <h1 className="text-center text-3xl mt-10">Loading...</h1>;
