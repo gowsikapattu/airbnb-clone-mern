@@ -269,13 +269,14 @@ const res = await axios.get(`${API}/rooms`);
       <div className="grid md:grid-cols-3 gap-6 p-10">
 
         {rooms
-          .filter((room) =>
-            room.location
-              .toLowerCase()
-              .includes(
-                search.toLowerCase()
-              )
-          )
+  .filter((room) => {
+    if (!room.location) return false;
+    return room.location
+      .toLowerCase()
+      .includes(search.toLowerCase());
+  })
+              
+          
           .map((room) => (
 
             <div

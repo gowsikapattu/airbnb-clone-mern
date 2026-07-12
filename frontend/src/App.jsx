@@ -12,7 +12,7 @@ import Payment from "./pages/Payment";
 import MapPage from "./pages/MapPage";
 import AddRoom from "./pages/AddRoom";
 import ForgotPassword from "./pages/ForgotPassword";
-
+import PaymentSuccess from "./pages/PaymentSuccess";
 function App() {
   return (
     <BrowserRouter>
@@ -28,6 +28,10 @@ function App() {
           path="/forgot-password"
           element={<ForgotPassword />}
         />
+        <Route
+  path="/payment-success"
+  element={<PaymentSuccess />}
+/>
       </Routes>
     </BrowserRouter>
   );

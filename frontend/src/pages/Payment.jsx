@@ -80,11 +80,17 @@ const room = location.state?.room;
         </div>
 
         <button
-          onClick={handlePayment}
-          className="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl text-lg font-bold"
-        >
-          Pay ₹3500
-        </button>
+  onClick={() => {
+    alert("Processing Payment...");
+
+    setTimeout(() => {
+      navigate("/payment-success");
+    }, 2000);
+  }}
+  className="bg-green-600 text-white px-8 py-3 rounded-xl"
+>
+  Pay Now
+</button>
 
       </div>
     </div>
